@@ -1,0 +1,1 @@
+http://www.liquidweb.com/kb/how-to-install-mongodb-on-centos-7/
