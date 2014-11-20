@@ -1,0 +1,1 @@
+https://www.digitalocean.com/community/tutorials/initial-server-setup-with-centos-7
