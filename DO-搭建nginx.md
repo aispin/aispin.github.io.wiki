@@ -1,13 +1,16 @@
-https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-server-blocks-on-centos-7
-
-
 ### 安装LEMP
 
 https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-centos-7
 
+### server block支持多域名配置
+
+http://wiki.nginx.org/ServerBlockExample
+https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-server-blocks-on-centos-7
+
 ### 403
 
 http://nginxlibrary.com/403-forbidden-error/
+http://www.nginxtips.com/403-forbidden-nginx/
 
 如果在nginx.conf里面include的站点配置含有非nginx默认的目录路径，可能会因为权限的问题引起403，需要确保当前用户在站点目录的每一个父级目录具有读、执行权限。
 
@@ -34,3 +37,7 @@ drwxr-xr-x lv   lv   wwwroot
 ```
 sudo chmod -R 755 /home/lv/wwwroot
 ```
+
+### 部署MEAN.JS站点
+
+https://hackhands.com/mean-io-vs-mean-js-deploying-latter-digitalocean/
