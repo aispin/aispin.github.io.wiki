@@ -41,3 +41,9 @@ sudo chmod -R 755 /home/lv/wwwroot
 ### 部署NODEJS站点
 
 https://www.digitalocean.com/community/tutorials/how-to-host-multiple-node-js-applications-on-a-single-vps-with-nginx-forever-and-crontab
+
+记得给starter.sh加执行权限哦
+
+```
+sudo chmod +x /home/lv/wwwroot/fex.im/starter.sh
+```
