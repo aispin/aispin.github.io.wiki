@@ -38,6 +38,6 @@ drwxr-xr-x lv   lv   wwwroot
 sudo chmod -R 755 /home/lv/wwwroot
 ```
 
-### 部署MEAN.JS站点
+### 部署NODEJS站点
 
-https://hackhands.com/mean-io-vs-mean-js-deploying-latter-digitalocean/
+https://www.digitalocean.com/community/tutorials/how-to-host-multiple-node-js-applications-on-a-single-vps-with-nginx-forever-and-crontab
