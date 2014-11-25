@@ -7,6 +7,8 @@ https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysq
 http://wiki.nginx.org/ServerBlockExample
 https://www.digitalocean.com/community/tutorials/how-to-set-up-nginx-server-blocks-on-centos-7
 
+配置文件举例：https://github.com/tiye/nginx-sites
+
 ### 403
 
 http://nginxlibrary.com/403-forbidden-error/
