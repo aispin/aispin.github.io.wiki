@@ -34,7 +34,7 @@
 
 5. 如果出现`A git directory for 'site' is found locally with remote(s)`的提示
 
-   请参考以下删除子模块的方法将site模块删除掉。 
+   请参考以下删除子模块的方法将site模块删除掉，然后重做4
 
 至此，正常的话你已成功将gh-pages分支添加为master分支的site子模块，两个目录包含各自内容，方便切换维护。
 
